@@ -1,0 +1,9 @@
+/captures
+/datasets
+/detections
+/logs
+/runs
+/__pycache__
+/requirements.txt
+/test_camera.py
+/test_capture.jpg
